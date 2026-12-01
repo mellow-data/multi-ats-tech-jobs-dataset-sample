@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.mellow-data/multi-ats-tech-jobs-api",
+  "description": "Query live Greenhouse, Lever, Ashby, and SmartRecruiters tech jobs with USD salaries and skills.",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/mellow-data/multi-ats-tech-jobs-dataset-sample",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://XZRCcrE5EliU4e9Mo.apify.actor/mcp",
+      "headers": [
+        {
+          "name": "Authorization",
+          "description": "Bearer token using your Apify API token (`Bearer <APIFY_TOKEN>`).",
+          "isRequired": true,
+          "isSecret": true
+        }
+      ]
+    }
+  ]
+}

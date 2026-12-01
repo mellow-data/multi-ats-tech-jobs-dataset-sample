@@ -1,0 +1,172 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Multi-ATS Tech Jobs Feed (Greenhouse, Lever & Ashby) Sample Dataset",
+  "type": "object",
+  "properties": {
+    "ats_platform": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Ats Platform",
+      "description": "Field `ats_platform` from multi-ats-tech-jobs-api.",
+      "example": "ashby"
+    },
+    "company_slug": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Company Slug",
+      "description": "Field `company_slug` from multi-ats-tech-jobs-api.",
+      "example": "notion"
+    },
+    "company_name": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Company Name",
+      "description": "Field `company_name` from multi-ats-tech-jobs-api.",
+      "example": "Notion"
+    },
+    "title": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Title",
+      "description": "Field `title` from multi-ats-tech-jobs-api.",
+      "example": "Business Operations & Strategy"
+    },
+    "department_norm": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Department Norm",
+      "description": "Field `department_norm` from multi-ats-tech-jobs-api.",
+      "example": "Finance & Legal"
+    },
+    "seniority": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Seniority",
+      "description": "Field `seniority` from multi-ats-tech-jobs-api.",
+      "example": "mid"
+    },
+    "employment_type": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Employment Type",
+      "description": "Field `employment_type` from multi-ats-tech-jobs-api.",
+      "example": "FullTime"
+    },
+    "location": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Location",
+      "description": "Field `location` from multi-ats-tech-jobs-api.",
+      "example": "San Francisco, California"
+    },
+    "country_hint": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Country Hint",
+      "description": "Field `country_hint` from multi-ats-tech-jobs-api.",
+      "example": "US"
+    },
+    "work_mode": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Work Mode",
+      "description": "Field `work_mode` from multi-ats-tech-jobs-api.",
+      "example": "onsite"
+    },
+    "is_remote": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "title": "Is Remote",
+      "description": "Field `is_remote` from multi-ats-tech-jobs-api.",
+      "example": 0
+    },
+    "has_salary": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "title": "Has Salary",
+      "description": "Field `has_salary` from multi-ats-tech-jobs-api.",
+      "example": 1
+    },
+    "salary_min_usd": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "title": "Salary Min Usd",
+      "description": "Field `salary_min_usd` from multi-ats-tech-jobs-api.",
+      "example": 150000
+    },
+    "salary_max_usd": {
+      "type": [
+        "integer",
+        "null"
+      ],
+      "title": "Salary Max Usd",
+      "description": "Field `salary_max_usd` from multi-ats-tech-jobs-api.",
+      "example": 175000
+    },
+    "salary_currency": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Salary Currency",
+      "description": "Field `salary_currency` from multi-ats-tech-jobs-api.",
+      "example": "USD"
+    },
+    "skills_json": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Skills Json",
+      "description": "Field `skills_json` from multi-ats-tech-jobs-api.",
+      "example": "[\"SQL\", \"LLM / GenAI\"]"
+    },
+    "job_url": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Job Url",
+      "description": "Field `job_url` from multi-ats-tech-jobs-api.",
+      "example": "https://jobs.ashbyhq.com/notion/0d000633-4a69-4dae-ab5f-da19b5ab8cc0"
+    },
+    "published_at": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "title": "Published At",
+      "description": "Field `published_at` from multi-ats-tech-jobs-api.",
+      "example": "2026-12-01T22:07:40Z"
+    }
+  },
+  "required": [
+    "ats_platform"
+  ]
+}

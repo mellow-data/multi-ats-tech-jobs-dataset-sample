@@ -1,0 +1,21 @@
+{
+  "clay_http_api_enrichment": {
+    "method": "POST",
+    "endpoint": "https://XZRCcrE5EliU4e9Mo.apify.actor/query",
+    "headers": {
+      "Authorization": "Bearer YOUR_APIFY_TOKEN",
+      "Content-Type": "application/json"
+    },
+    "body": {
+      "departments": [
+        "Engineering",
+        "AI & ML"
+      ],
+      "hasSalaryOnly": true,
+      "maxResults": 25
+    },
+    "write_to_table_list_path": "items",
+    "sculptor_spec_url": "https://apify.com/mellowbot/multi-ats-tech-jobs-api.md",
+    "note": "Server Actor automatically caps JSON payload under 200 KB for Clay cell limits."
+  }
+}
