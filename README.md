@@ -1,10 +1,16 @@
+<p align="center">
+  <img src="https://mellowdata.net/logo.png" alt="Mellow Data logo" width="72" height="72">
+</p>
+
 # Multi-ATS Tech Jobs Feed (Greenhouse, Lever & Ashby) Sample Dataset
 
 Sample of live open tech and startup job postings aggregated directly from public Greenhouse, Lever, Ashby, and SmartRecruiters career boards with parsed USD salary bands, seniority levels, remote flags, and 50+ normalized tech skills.
 
-This repository contains a **75-row sample** (`data/sample.csv`, `data/sample.parquet`, `data/sample.jsonl`) from the live production database (**18,701 records** as of 2026-12-01).
+This repository contains a **75-row sample** (`data/sample.csv`, `data/sample.parquet`, `data/sample.jsonl`) from the live Mellow Data database (**18,801 live roles across 166 company boards**; query `GET https://jobs.mellowdata.net/v1/health` for exact live counts).
 
-**Full live API and MCP Server on Apify:** [https://apify.com/mellowbot/multi-ats-tech-jobs-api](https://apify.com/mellowbot/multi-ats-tech-jobs-api) ($1.50 / 1,000 records)
+**Direct REST API & Remote MCP (Mellow Data):** [https://mellowdata.net/ats-jobs](https://mellowdata.net/ats-jobs) (`https://jobs.mellowdata.net/v1/jobs` | `https://jobs.mellowdata.net/mcp`)
+
+**Apify Store Actor:** [https://apify.com/mellowbot/multi-ats-tech-jobs-api](https://apify.com/mellowbot/multi-ats-tech-jobs-api) ($1.50 / 1,000 records)
 
 ## Common Use Cases
 
@@ -81,3 +87,7 @@ curl -X POST "https://XZRCcrE5EliU4e9Mo.apify.actor/query" \
 - Apify Store Actor & Interactive Input UI: https://apify.com/mellowbot/multi-ats-tech-jobs-api
 - Apify LLM Markdown Spec (for Clay Sculptor / agents): https://apify.com/mellowbot/multi-ats-tech-jobs-api.md
 - Apify MCP Server Registry: https://mcp.apify.com?tools=mellowbot/multi-ats-tech-jobs-api
+- Mellow Data Portal & Direct API Keys: https://mellowdata.net/ats-jobs
+- Direct Edge REST Endpoint: `https://jobs.mellowdata.net/v1/jobs` (health: `https://jobs.mellowdata.net/v1/health`)
+- Direct Remote MCP Endpoint: `https://jobs.mellowdata.net/mcp`
+- Support: `hello@mellowdata.net`
